@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;600&family=Ubuntu:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+
+    <script defer src="js/script.js"></script>
+
+    <title>Frontend Mentor | [Blogr]</title>
+  </head>
+  <body>
+    <section class="blogr__hero" aria-label="hero">
+      <div class="blogr__container blogr__flex">
+        <header class="blogr__header">
+          <div class="blogr__wrapper">
+            <img src="./images/logo.svg" alt="Blogr" class="blogr__logo" />
+
+            <button
+              class="blogr__hamburger-btn js-hamburger"
+              aria-expanded="false"
+              aria-label="navigation dropdown menu"
+            >
+              <img
+                src="./images/icon-hamburger.svg"
+                alt=""
+                aria-hidden="true"
+                class="blogr__hamburger js-img"
+              />
+            </button>
+          </div>
+
+          <nav
+            class="blogr__nav blogr__nav--primary js-nav"
+            aria-label="primary"
+          >
+            <ul class="blogr__list blogr__list--primary">
+              <li class="blogr__item blogr__item--primary">
+                <a href="#" class="blogr__link blogr__link--primary js-link">
+                  Product
+                </a>
+
+                <ul
+                  aria-expanded="false"
+                  class="blogr__sublist blogr__sublist--primary js-sublist"
+                >
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Overview
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Pricing
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Marketplace
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Features
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Integrations
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="blogr__item blogr__item--primary">
+                <a href="#" class="blogr__link blogr__link--primary js-link">
+                  Company
+                </a>
+                <ul
+                  aria-expanded="false"
+                  class="blogr__sublist blogr__sublist--primary js-sublist"
+                >
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      About
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Team
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Blog
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Careers
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="blogr__item blogr__item--primary">
+                <a href="#" class="blogr__link blogr__link--primary js-link">
+                  Connect
+                </a>
+                <ul
+                  aria-expanded="false"
+                  class="blogr__sublist blogr__sublist--primary js-sublist"
+                >
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Contact
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      Newsletter
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--primary">
+                    <a href="#" class="blogr__sublink blogr__sublink--primary">
+                      LinkedIn
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="blogr__btns-wrapper blogr__btns-wrapper--top">
+                <div class="blogr__btns-wrapper blogr__btns-wrapper--top">
+                  <a
+                    href="#"
+                    class="blogr__link blogr__link--primary blogr__link--login"
+                  >
+                    Login
+                  </a>
+
+                  <a
+                    href="#"
+                    class="blogr__btn blogr__btn--white blogr__btn--white-menu"
+                  >
+                    Sign Up
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </nav>
+        </header>
+
+        <div class="blogr__heading">
+          <h1 class="blogr__heading-primary">A modern publishing platform</h1>
+          <p class="blogr__text">
+            Grow your audience and build your online brand
+          </p>
+
+          <div class="blogr__btns-wrapper">
+            <a href="#" class="blogr__btn blogr__btn--white">Start for Free</a>
+            <a href="#" class="blogr__btn blogr__btn--outline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="blogr__main">
+      <h2 class="blogr__heading blogr__heading-secondary">
+        Designed for the future
+      </h2>
+
+      <section class="blogr__section-big blogr__section-big--reverse">
+        <picture
+          aria-hidden="true"
+          class="blogr__picture blogr__picture--right"
+        >
+          <source
+            srcset="./images/illustration-editor-desktop.svg"
+            media="(min-width: 800px)"
+          />
+          <img
+            src="./images/illustration-editor-mobile.svg"
+            alt=""
+            class="blogr__img blogr__img--right"
+          />
+        </picture>
+
+        <div
+          class="blogr__description-wrapper blogr__description-wrapper--left"
+        >
+          <h3 class="blogr__heading blogr__heading-tertiary">
+            Introducing an extensible editor
+          </h3>
+          <p class="blogr__description">
+            Blogr features an exceedingly intuitive interface which lets you
+            focus on one thing: creating content. The editor supports management
+            of multiple blogs and allows easy manipulation of embeds such as
+            images, videos, and Markdown. Extensibility with plugins and themes
+            provide easy ways to add functionality or change the looks of a
+            blog.
+          </p>
+
+          <h3 class="blogr__heading blogr__heading-tertiary">
+            Robust content management
+          </h3>
+          <p class="blogr__description">
+            Flexible content management enables users to easily move through
+            posts. Increase the usability of your blog by adding customized
+            categories, sections, format, or flow. With this functionality,
+            you’re in full control.
+          </p>
+        </div>
+      </section>
+
+      <section class="blogr__section-small">
+        <div class="img__wrapper">
+          <img
+            src="./images/illustration-phones.svg"
+            alt=""
+            aria-hidden="true"
+            class="blogr__img blogr__img--phones"
+          />
+        </div>
+
+        <div class="blogr__container blogr__container--small">
+          <h3
+            class="
+              blogr__heading
+              blogr__heading-tertiary
+              blogr__heading-tertiary--white
+            "
+          >
+            State of the Art Infrastructure
+          </h3>
+          <p class="blogr__description blogr__description--white">
+            With reliability and speed in mind, worldwide data centers provide
+            the backbone for ultra-fast connectivity. This ensures your site
+            will load instantly, no matter where your readers are, keeping your
+            site competitive.
+          </p>
+        </div>
+      </section>
+
+      <section class="blogr__section-big">
+        <picture aria-hidden="true" class="blogr__picture blogr__picture--left">
+          <source
+            srcset="./images/illustration-laptop-desktop.svg"
+            media="(min-width: 800px)"
+          />
+          <img
+            src="./images/illustration-laptop-mobile.svg"
+            alt=""
+            class="blogr__img blogr__img--left"
+          />
+        </picture>
+
+        <div
+          class="blogr__description-wrapper blogr__description-wrapper--right"
+        >
+          <h3 class="blogr__heading blogr__heading-tertiary">
+            Free, open, simple
+          </h3>
+          <p class="blogr__description">
+            Blogr is a free and open source application backed by a large
+            community of helpful developers. It supports features such as code
+            syntax highlighting, RSS feeds, social media integration,
+            third-party commenting tools, and works seamlessly with Google
+            Analytics. The architecture is clean and is relatively easy to
+            learn.
+          </p>
+
+          <h3 class="blogr__heading blogr__heading-tertiary">
+            Powerful tooling
+          </h3>
+          <p class="blogr__description">
+            Batteries included. We built a simple and straightforward CLI tool
+            that makes customization and deployment a breeze, but capable of
+            producing even the most complicated sites.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="blogr__footer">
+      <div class="blogr__container">
+        <div class="blogr__footer-wrapper">
+          <img
+            src="./images/logo.svg"
+            alt="Blogr"
+            class="blogr__logo blogr__logo--footer"
+          />
+          <nav class="blogr__nav blogr__nav--secondary" aria-label="secondary">
+            <ul class="blogr__list blogr__list--secondary">
+              <li class="blogr__item blogr__item--secondary">
+                <a href="#" class="blogr__link blogr__link--secondary">
+                  Product
+                </a>
+                <ul class="blogr__sublist blogr__sublist--secondary">
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Overview
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Pricing
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Marketplace
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Features
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Integrations
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="blogr__item blogr__item--secondary">
+                <a href="#" class="blogr__link blogr__link--secondary">
+                  Company
+                </a>
+                <ul class="blogr__sublist blogr__sublist--secondary">
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      About
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Team
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Blog
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Careers
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="blogr__item blogr__item--secondary">
+                <a href="#" class="blogr__link blogr__link--secondary">
+                  Connect
+                </a>
+                <ul class="blogr__sublist blogr__sublist--secondary">
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Contact
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      Newsletter
+                    </a>
+                  </li>
+                  <li class="blogr__subitem blogr__subitem--secondary">
+                    <a
+                      href="#"
+                      class="blogr__sublink blogr__sublink--secondary"
+                    >
+                      LinkedIn
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+  
+    </footer>
+  </body>
+</html>
